@@ -8,7 +8,7 @@ interface QuickLinkCardProps {
 
 const QuickLinkCard: React.FC<QuickLinkCardProps> = ({ icon, title, subtitle }) => {
     return (
-        <div className="bg-white rounded-[2rem] shadow-sm border border-gray-100 p-5 flex flex-col items-center text-center h-full transition-all duration-300 hover:shadow-lg group cursor-pointer relative overflow-hidden">
+        <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-5 flex flex-col items-center text-center h-full transition-all duration-300 hover:shadow-lg group cursor-pointer relative overflow-hidden">
 
             {/* Soft Icon Background */}
             <div className="w-20 h-20 bg-gray-50 rounded-[1.5rem] flex items-center justify-center text-3xl mb-4 group-hover:scale-105 transition-transform duration-300">

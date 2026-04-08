@@ -22,7 +22,7 @@ interface Props {
 export function CollegeTable({ colleges, currentPage, totalPages }: Props) {
     if (colleges.length === 0) {
         return (
-            <div className="text-center py-20 bg-white rounded-3xl border border-dashed border-gray-200 mt-6">
+            <div className="text-center py-20 bg-white rounded-xl border border-dashed border-gray-200 mt-6">
                 <div className="text-gray-400 text-sm font-medium">No colleges found matching your criteria.</div>
             </div>
         );
@@ -83,9 +83,9 @@ function CollegeRow({ college }: { college: College }) {
     const [expanded, setExpanded] = React.useState(false);
 
     return (
-        <tr className="group hover:bg-blue-50/30 transition-colors">
+        <tr className="group hover:bg-slate-50/30 transition-colors">
             <td className="py-4 pl-6 pr-4 align-top">
-                <span className="font-black text-xs text-blue-600 bg-blue-50 px-2 py-1 rounded-md">
+                <span className="font-black text-xs text-slate-600 bg-slate-50 px-2 py-1 rounded-md">
                     {college.collegeCode}
                 </span>
             </td>
@@ -135,7 +135,7 @@ function CollegeRow({ college }: { college: College }) {
                     {!expanded && college.branches.length > 3 && (
                         <button
                             onClick={() => setExpanded(true)}
-                            className="inline-block px-2 py-0.5 bg-blue-50 hover:bg-blue-100 text-blue-600 rounded text-[9px] font-bold transition-colors cursor-pointer"
+                            className="inline-block px-2 py-0.5 bg-slate-50 hover:bg-slate-100 text-slate-600 rounded text-[9px] font-bold transition-colors cursor-pointer"
                         >
                             +{college.branches.length - 3} more
                         </button>

@@ -147,7 +147,7 @@ export const TimelineEditor = () => {
                                     className="w-full h-9 bg-white border border-gray-200 rounded-lg px-3 text-xs font-black uppercase tracking-wide appearance-none cursor-pointer"
                                     style={{
                                         color: step.status === 'completed' ? '#16a34a' :
-                                            step.status === 'current' ? '#1e40af' : '#9ca3af'
+                                            step.status === 'current' ? '#303552' : '#9ca3af'
                                     }}
                                 >
                                     <option value="upcoming">Upcoming</option>
@@ -231,7 +231,7 @@ export const TimelineEditor = () => {
                 <Button
                     onClick={handleSave}
                     disabled={saving}
-                    className="bg-[#1e40af] hover:bg-[#1e3a8a] text-white px-8 h-10 text-[10px] font-black tracking-widest uppercase shadow-lg shadow-blue-900/20 w-48"
+                    className="bg-[#303552] hover:bg-[#1e3a8a] text-white px-8 h-10 text-[10px] font-black tracking-widest uppercase shadow-lg shadow-slate-900/20 w-48"
                 >
                     {saving ? 'Saving...' : 'Publish Journey'}
                 </Button>

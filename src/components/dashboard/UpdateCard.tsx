@@ -11,7 +11,7 @@ interface UpdateItem {
 
 const UpdateCard: React.FC<{ updates: UpdateItem[] }> = ({ updates }) => {
     return (
-        <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 animate-fade-in">
+        <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-6 animate-fade-in">
             <h3 className="text-[9px] font-black text-gray-300 uppercase tracking-widest mb-4">
                 Institutional Updates
             </h3>
@@ -35,7 +35,7 @@ const UpdateCard: React.FC<{ updates: UpdateItem[] }> = ({ updates }) => {
                                 href={update.attachmentUrl}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="inline-flex items-center gap-1 mt-2 text-[9px] font-black text-[#1e40af] hover:underline"
+                                className="inline-flex items-center gap-1 mt-2 text-[9px] font-black text-[#303552] hover:underline"
                             >
                                 <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
                                 DOWNLOAD ATTACHMENT

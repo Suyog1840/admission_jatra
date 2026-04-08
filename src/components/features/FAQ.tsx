@@ -32,23 +32,23 @@ export const FAQ: React.FC = () => {
             <div className="max-w-3xl mx-auto px-6 sm:px-8">
                 <div className="text-center mb-10">
                     <h2 className="text-2xl md:text-3xl font-black text-[#020617] tracking-tight mb-4">Frequently Asked Questions</h2>
-                    <div className="w-12 h-1 bg-[#1e40af] rounded-full mx-auto"></div>
+                    <div className="w-12 h-1 bg-[#303552] rounded-full mx-auto"></div>
                 </div>
 
                 <div className="space-y-4">
                     {faqs.map((faq, index) => (
                         <div
                             key={index}
-                            className={`border border-gray-100 rounded-2xl transition-all duration-300 ${openIndex === index ? 'bg-gray-50 shadow-md shadow-blue-50/50 border-blue-100' : 'bg-white hover:border-gray-200'}`}
+                            className={`border border-gray-100 rounded-xl transition-all duration-300 ${openIndex === index ? 'bg-gray-50 shadow-md shadow-slate-50/50 border-slate-100' : 'bg-white hover:border-gray-200'}`}
                         >
                             <button
                                 onClick={() => toggleFAQ(index)}
                                 className="w-full flex items-center justify-between p-5 text-left focus:outline-none"
                             >
-                                <span className={`text-sm md:text-base font-bold ${openIndex === index ? 'text-[#1e40af]' : 'text-[#020617]'}`}>
+                                <span className={`text-sm md:text-base font-bold ${openIndex === index ? 'text-[#303552]' : 'text-[#020617]'}`}>
                                     {faq.question}
                                 </span>
-                                <span className={`flex items-center justify-center w-6 h-6 rounded-full transition-transform duration-300 ${openIndex === index ? 'rotate-180 bg-blue-100 text-blue-700' : 'bg-gray-100 text-gray-500'}`}>
+                                <span className={`flex items-center justify-center w-6 h-6 rounded-full transition-transform duration-300 ${openIndex === index ? 'rotate-180 bg-slate-100 text-slate-700' : 'bg-gray-100 text-gray-500'}`}>
                                     <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M19 9l-7 7-7-7"></path>
                                     </svg>

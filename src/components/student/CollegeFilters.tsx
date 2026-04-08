@@ -104,7 +104,7 @@ export function CollegeFilters() {
     ];
 
     return (
-        <div className="flex flex-col gap-4 p-4 bg-white rounded-2xl shadow-sm border border-gray-100">
+        <div className="flex flex-col gap-4 p-4 bg-white rounded-xl shadow-sm border border-gray-100">
             <div className="flex flex-wrap items-center gap-3">
                 <SearchInput
                     onSearch={setSearch}

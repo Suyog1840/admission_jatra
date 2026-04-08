@@ -320,7 +320,7 @@ export const EnrollmentsTab = () => {
                                         <div className="text-[9px] text-gray-400">{student.domicileState || '-'}</div>
                                     </td>
                                     <td className="py-2.5">
-                                        <div className="font-black text-xs text-[#1e40af]">#{student.rank || 'N/A'}</div>
+                                        <div className="font-black text-xs text-[#303552]">#{student.rank || 'N/A'}</div>
                                         <div className="text-[8px] uppercase tracking-wider text-gray-400">{student.examType || '-'}</div>
                                     </td>
                                     <td className="py-2.5">
@@ -365,7 +365,7 @@ export const EnrollmentsTab = () => {
                                     <td className="py-2.5 text-center">
                                         <div className="relative inline-block w-[130px]">
                                             <select
-                                                className={`appearance-none w-full bg-gray-50 border text-[9px] rounded-lg px-2 py-1.5 pr-6 focus:outline-none focus:border-blue-500 font-bold transition-all ${student.mentor ? 'text-blue-700 border-blue-100 bg-blue-50' : 'text-gray-500 border-gray-200'
+                                                className={`appearance-none w-full bg-gray-50 border text-[9px] rounded-lg px-2 py-1.5 pr-6 focus:outline-none focus:border-slate-500 font-bold transition-all ${student.mentor ? 'text-slate-700 border-slate-100 bg-slate-50' : 'text-gray-500 border-gray-200'
                                                     }`}
                                                 onChange={(e) => handleAssign(student.id, e.target.value)}
                                                 value={student.mentorId || "unassigned"}
@@ -378,9 +378,9 @@ export const EnrollmentsTab = () => {
                                             </select>
                                             <div className="absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none">
                                                 {assigningId === student.id ? (
-                                                    <div className="w-2 h-2 border-2 border-blue-600 border-t-transparent rounded-full animate-spin"></div>
+                                                    <div className="w-2 h-2 border-2 border-slate-600 border-t-transparent rounded-full animate-spin"></div>
                                                 ) : (
-                                                    <svg className={`w-2 h-2 ${student.mentor ? 'text-blue-500' : 'text-gray-400'}`} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M19 9l-7 7-7-7"></path></svg>
+                                                    <svg className={`w-2 h-2 ${student.mentor ? 'text-slate-500' : 'text-gray-400'}`} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M19 9l-7 7-7-7"></path></svg>
                                                 )}
                                             </div>
                                         </div>

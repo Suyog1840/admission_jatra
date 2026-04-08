@@ -6,11 +6,11 @@ import Footer from '../../components/layout/Footer';
 import { User } from '../../types';
 import { WhyChooseUs } from '../../components/features/WhyChooseUs';
 import { SmartPredictor } from '../../components/features/SmartPredictor';
-import { ServiceCard } from '../../components/features/ServiceCard';
 import { Achievements } from '../../components/features/Achievements';
 import { FAQ } from '../../components/features/FAQ';
 import { PremiereResources } from '../../components/features/PremiereResources';
 import HeroSlider from '../../components/home/HeroSlider';
+import CounsellorSlider from '../../components/home/CounsellorSlider';
 
 // Import Local Logos
 import djLogo from '../../assets/dj.png';
@@ -38,40 +38,42 @@ const COLLEGES = [
 ];
 
 const LandingPage: React.FC<LandingPageProps> = ({ user }) => {
+    // ENROLLMENT DISABLED — logout kept for future
     const handleLogout = () => {
         console.log("Logout clicked");
     };
 
     return (
-        <div className="bg-white min-h-screen font-sans selection:bg-blue-100 selection:text-blue-900">
+        <div className="bg-white min-h-screen font-sans selection:bg-orange-100 selection:text-orange-900">
             <Navbar user={user || null} onLogout={handleLogout} />
 
             {/* Hero Section */}
-            <HeroSlider user={user} />
+            <HeroSlider />
 
-            {/* Premier Institutions Slider */}
+            {/* Counsellors Section */}
+            <CounsellorSlider />
+
+            {/* Premier Institutions Slider - Disabled per request
             <div className="w-full max-w-7xl mx-auto px-6 py-10">
-                <p className="text-[10px] font-black text-gray-400 uppercase tracking-[0.3em] mb-6 text-center">Premier Institutions Covered</p>
+                <p className="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em] mb-6 text-center">Premier Institutions Covered</p>
 
                 <div className="relative w-full overflow-hidden mask-gradient">
-                    {/* Gradient Masks */}
                     <div className="absolute left-0 top-0 bottom-0 w-12 md:w-24 bg-gradient-to-r from-white to-transparent z-10"></div>
                     <div className="absolute right-0 top-0 bottom-0 w-12 md:w-24 bg-gradient-to-l from-white to-transparent z-10"></div>
 
-                    {/* Slider Track */}
                     <div className="flex gap-12 w-max animate-scroll" style={{ animation: 'scroll 30s linear infinite' }}>
                         {[...Array(2)].map((_, listIndex) => (
                             <div key={listIndex} className="flex gap-12 items-center">
                                 {COLLEGES.map((college, i) => (
                                     <div key={i} className="flex flex-col items-center gap-2 group cursor-pointer transition-all duration-300">
-                                        <div className="w-14 h-14 md:w-16 md:h-16 bg-white rounded-xl flex items-center justify-center border border-gray-100 group-hover:shadow-md group-hover:shadow-blue-100 transition-all p-2 grayscale group-hover:grayscale-0">
+                                        <div className="w-14 h-14 md:w-16 md:h-16 bg-white rounded-xl flex items-center justify-center border border-slate-100 group-hover:shadow-md group-hover:shadow-slate-100 transition-all p-2 grayscale group-hover:grayscale-0">
                                             <img
                                                 src={college.logo}
                                                 alt={`${college.name} Logo`}
                                                 className="w-full h-full object-contain"
                                             />
                                         </div>
-                                        <span className="hidden md:block text-[8px] font-black text-gray-300 uppercase tracking-widest group-hover:text-[#1e40af] transition-colors">{college.name}</span>
+                                        <span className="hidden md:block text-[8px] font-black text-slate-300 uppercase tracking-widest group-hover:text-[#303552] transition-colors">{college.name}</span>
                                     </div>
                                 ))}
                             </div>
@@ -79,6 +81,7 @@ const LandingPage: React.FC<LandingPageProps> = ({ user }) => {
                     </div>
                 </div>
             </div>
+            */}
 
             {/* Why Choose Us */}
             <WhyChooseUs />

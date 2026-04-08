@@ -58,21 +58,21 @@ export const DocVaultTab = () => {
 
             {/* 1. Preference List Dispatch (Restored) */}
             <div className="bg-white rounded-[1.5rem] p-8 shadow-xl border border-gray-100 text-center flex flex-col items-center justify-center min-h-[250px]">
-                <div className="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center mb-4 text-2xl shadow-sm filter drop-shadow-sm">
+                <div className="w-14 h-14 bg-slate-50 rounded-xl flex items-center justify-center mb-4 text-2xl shadow-sm filter drop-shadow-sm">
                     📂
                 </div>
                 <Heading as="h3" className="mb-2">Preference List Dispatch</Heading>
                 <Subheading className="max-w-xs mx-auto leading-relaxed mb-6 text-gray-500">
                     Instantly push custom preference lists.
                 </Subheading>
-                <Button className="w-full max-w-xs bg-[#1e40af] hover:bg-[#1e3a8a] py-3 rounded-xl text-[10px] font-black shadow-lg shadow-blue-900/20 uppercase tracking-widest">
+                <Button className="w-full max-w-xs bg-[#303552] hover:bg-[#1e3a8a] py-3 rounded-xl text-[10px] font-black shadow-lg shadow-slate-900/20 uppercase tracking-widest">
                     Select PDF Document
                 </Button>
             </div>
 
             {/* 2. Fees Upload Card (New Feature) */}
             <div className="bg-white rounded-[1.5rem] p-8 shadow-xl border border-gray-100 text-center flex flex-col items-center justify-center min-h-[250px]">
-                <div className="w-14 h-14 bg-green-50 rounded-2xl flex items-center justify-center mb-4 text-2xl shadow-sm filter drop-shadow-sm">
+                <div className="w-14 h-14 bg-green-50 rounded-xl flex items-center justify-center mb-4 text-2xl shadow-sm filter drop-shadow-sm">
                     💰
                 </div>
                 <Heading as="h3" className="mb-2">Upload Fees Structure</Heading>
@@ -90,7 +90,7 @@ export const DocVaultTab = () => {
                     />
                     <Button
                         disabled={uploading}
-                        className="w-full bg-[#1e40af] hover:bg-[#1e3a8a] py-3 rounded-xl text-[10px] font-black shadow-lg shadow-blue-900/20 uppercase tracking-widest pointer-events-none"
+                        className="w-full bg-[#303552] hover:bg-[#1e3a8a] py-3 rounded-xl text-[10px] font-black shadow-lg shadow-slate-900/20 uppercase tracking-widest pointer-events-none"
                     >
                         {uploading ? 'Uploading...' : 'Select PDF Definition'}
                     </Button>
@@ -105,7 +105,7 @@ export const DocVaultTab = () => {
 
             {/* 3. Bulk Mentor Allocation (Restored) */}
             <div className="bg-white rounded-[1.5rem] p-8 shadow-xl border border-gray-100 min-h-[250px] flex flex-col justify-center text-center items-center">
-                <div className="w-14 h-14 bg-purple-50 rounded-2xl flex items-center justify-center mb-4 text-2xl shadow-sm filter drop-shadow-sm">
+                <div className="w-14 h-14 bg-purple-50 rounded-xl flex items-center justify-center mb-4 text-2xl shadow-sm filter drop-shadow-sm">
                     👥
                 </div>
                 <Heading as="h3" className="mb-6">Bulk Mentor Allocation</Heading>
@@ -122,7 +122,7 @@ export const DocVaultTab = () => {
                         </div>
                     </div>
 
-                    <Button className="w-full bg-[#1e40af] hover:bg-[#1e3a8a] py-3 rounded-xl text-[10px] font-black shadow-lg shadow-blue-900/20 uppercase tracking-widest">
+                    <Button className="w-full bg-[#303552] hover:bg-[#1e3a8a] py-3 rounded-xl text-[10px] font-black shadow-lg shadow-slate-900/20 uppercase tracking-widest">
                         Run Allocation Logic
                     </Button>
                 </div>

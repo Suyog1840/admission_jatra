@@ -24,13 +24,13 @@ export default function FeeCard({ fee }: FeeCardProps) {
     };
 
     return (
-        <div className="bg-white rounded-[2rem] shadow-sm border border-gray-100 p-6 flex flex-col items-center text-center h-full transition-all duration-300 hover:shadow-xl hover:-translate-y-1 group relative overflow-hidden">
+        <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-6 flex flex-col items-center text-center h-full transition-all duration-300 hover:shadow-xl hover:-translate-y-1 group relative overflow-hidden">
 
             {/* Top Decoration */}
-            <div className="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-blue-400 to-[#1e40af] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            <div className="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-slate-400 to-[#303552] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
 
             {/* Icon/Code Area */}
-            <div className="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-[#1e40af] font-black text-xl mb-4 shadow-inner group-hover:bg-[#1e40af] group-hover:text-white transition-colors duration-300">
+            <div className="w-16 h-16 bg-slate-50 rounded-xl flex items-center justify-center text-[#303552] font-black text-xl mb-4 shadow-inner group-hover:bg-[#303552] group-hover:text-white transition-colors duration-300">
                 {fee.collegeCode.substring(0, 2)}
             </div>
 
@@ -50,7 +50,7 @@ export default function FeeCard({ fee }: FeeCardProps) {
                 variant="primary"
                 size="sm"
                 onClick={handleDownload}
-                className="w-full shadow-blue-100/50"
+                className="w-full shadow-slate-100/50"
             >
                 <span className="mr-2">⬇️</span> Download PDF
             </Button>

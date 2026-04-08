@@ -98,7 +98,7 @@ export default async function StudentDashboardPage() {
 
                     <PredictorWidget />
 
-                    <div className="bg-white rounded-[2rem] shadow-sm border border-gray-100 p-8 text-center animate-fade-in border-dashed">
+                    <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-8 text-center animate-fade-in border-dashed">
                         <div className="w-12 h-12 bg-orange-50 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
                             🧭
                         </div>

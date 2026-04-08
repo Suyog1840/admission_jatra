@@ -86,7 +86,7 @@ export const SmartPredictor: React.FC = () => {
     };
 
     const renderForm = () => (
-        <form onSubmit={handlePredict} className="bg-white/80 backdrop-blur-md rounded-[2rem] p-8 md:p-10 shadow-xl shadow-[#1e40af]/5 border border-white relative z-10 w-full text-left">
+        <form onSubmit={handlePredict} className="bg-white/80 backdrop-blur-md rounded-xl p-8 md:p-10 shadow-xl shadow-[#303552]/5 border border-white relative z-10 w-full text-left">
             <h3 className="text-2xl font-black text-[#020617] mb-2 text-center">Find Your Best Matches</h3>
             <p className="text-gray-400 text-sm font-medium text-center mb-8">Enter your details to generate personalized AI predictions.</p>
 
@@ -107,7 +107,7 @@ export const SmartPredictor: React.FC = () => {
                             placeholder="e.g. 98.50"
                             value={mhtcet}
                             onChange={(e) => setMhtcet(e.target.value)}
-                            className="h-12 bg-gray-50/50 border border-gray-200 rounded-xl px-4 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all font-medium text-gray-900 placeholder-gray-400"
+                            className="h-12 bg-gray-50/50 border border-gray-200 rounded-xl px-4 focus:outline-none focus:ring-2 focus:ring-slate-500 focus:border-transparent transition-all font-medium text-gray-900 placeholder-gray-400"
                         />
                     </div>
                     <div className="flex flex-col">
@@ -118,7 +118,7 @@ export const SmartPredictor: React.FC = () => {
                             placeholder="e.g. 85.00"
                             value={jee}
                             onChange={(e) => setJee(e.target.value)}
-                            className="h-12 bg-gray-50/50 border border-gray-200 rounded-xl px-4 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all font-medium text-gray-900 placeholder-gray-400"
+                            className="h-12 bg-gray-50/50 border border-gray-200 rounded-xl px-4 focus:outline-none focus:ring-2 focus:ring-slate-500 focus:border-transparent transition-all font-medium text-gray-900 placeholder-gray-400"
                         />
                     </div>
                 </div>
@@ -129,7 +129,7 @@ export const SmartPredictor: React.FC = () => {
                     <select
                         value={category}
                         onChange={(e) => setCategory(e.target.value)}
-                        className="h-12 bg-gray-50/50 border border-gray-200 rounded-xl px-4 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all font-medium text-gray-900"
+                        className="h-12 bg-gray-50/50 border border-gray-200 rounded-xl px-4 focus:outline-none focus:ring-2 focus:ring-slate-500 focus:border-transparent transition-all font-medium text-gray-900"
                     >
                         {CATEGORIES.map(cat => <option key={cat} value={cat}>{cat}</option>)}
                     </select>
@@ -140,7 +140,7 @@ export const SmartPredictor: React.FC = () => {
                     <select
                         value={gender}
                         onChange={(e) => setGender(e.target.value)}
-                        className="h-12 bg-gray-50/50 border border-gray-200 rounded-xl px-4 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all font-medium text-gray-900"
+                        className="h-12 bg-gray-50/50 border border-gray-200 rounded-xl px-4 focus:outline-none focus:ring-2 focus:ring-slate-500 focus:border-transparent transition-all font-medium text-gray-900"
                     >
                         {GENDERS.map(g => <option key={g} value={g}>{g}</option>)}
                     </select>
@@ -151,7 +151,7 @@ export const SmartPredictor: React.FC = () => {
                     <select
                         value={homeUniversity}
                         onChange={(e) => setHomeUniversity(e.target.value)}
-                        className="h-12 bg-gray-50/50 border border-gray-200 rounded-xl px-4 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all font-medium text-gray-900"
+                        className="h-12 bg-gray-50/50 border border-gray-200 rounded-xl px-4 focus:outline-none focus:ring-2 focus:ring-slate-500 focus:border-transparent transition-all font-medium text-gray-900"
                     >
                         {UNIVERSITIES.map((u: string) => <option key={u} value={u}>{u}</option>)}
                     </select>
@@ -177,7 +177,7 @@ export const SmartPredictor: React.FC = () => {
                                 key={b}
                                 className={`flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1 transition-colors ${
                                     branchPreference === b
-                                        ? 'bg-blue-50 text-[#1e40af]'
+                                        ? 'bg-slate-50 text-[#303552]'
                                         : 'hover:bg-gray-100 text-gray-700'
                                 }`}
                             >
@@ -187,14 +187,14 @@ export const SmartPredictor: React.FC = () => {
                                     value={b}
                                     checked={branchPreference === b}
                                     onChange={() => setBranchPreference(b)}
-                                    className="w-3.5 h-3.5 text-[#1e40af] border-gray-300 focus:ring-[#1e40af] focus:ring-2 cursor-pointer flex-shrink-0"
+                                    className="w-3.5 h-3.5 text-[#303552] border-gray-300 focus:ring-[#303552] focus:ring-2 cursor-pointer flex-shrink-0"
                                 />
                                 <span className="text-sm font-medium leading-tight">{b}</span>
                             </label>
                         ))}
                     </div>
                     {branchPreference && (
-                        <p className="mt-1.5 text-[10px] font-bold text-[#1e40af] uppercase tracking-wide">
+                        <p className="mt-1.5 text-[10px] font-bold text-[#303552] uppercase tracking-wide">
                             ✓ Selected: {branchPreference}
                         </p>
                     )}
@@ -218,9 +218,9 @@ export const SmartPredictor: React.FC = () => {
                                             setDistrictPreference(prev => prev.filter(item => item !== d));
                                         }
                                     }}
-                                    className="mt-1 w-4 h-4 text-[#1e40af] bg-white border-gray-300 rounded focus:ring-[#1e40af] focus:ring-2 transition-all cursor-pointer"
+                                    className="mt-1 w-4 h-4 text-[#303552] bg-white border-gray-300 rounded focus:ring-[#303552] focus:ring-2 transition-all cursor-pointer"
                                 />
-                                <span className="text-sm font-medium text-gray-700 group-hover:text-[#1e40af] transition-colors leading-tight">
+                                <span className="text-sm font-medium text-gray-700 group-hover:text-[#303552] transition-colors leading-tight">
                                     {d}
                                 </span>
                             </label>
@@ -232,7 +232,7 @@ export const SmartPredictor: React.FC = () => {
             <button
                 type="submit"
                 disabled={isPending}
-                className="w-full h-14 bg-gradient-to-r from-[#020617] to-[#1e40af] hover:from-[#1e40af] hover:to-[#020617] text-white rounded-xl text-sm font-black shadow-xl shadow-blue-900/20 transition-all transform hover:-translate-y-1 uppercase tracking-widest flex items-center justify-center gap-2 group disabled:opacity-70 disabled:cursor-not-allowed disabled:transform-none"
+                className="w-full h-14 bg-gradient-to-r from-[#020617] to-[#303552] hover:from-[#303552] hover:to-[#020617] text-white rounded-xl text-sm font-black shadow-xl shadow-slate-900/20 transition-all transform hover:-translate-y-1 uppercase tracking-widest flex items-center justify-center gap-2 group disabled:opacity-70 disabled:cursor-not-allowed disabled:transform-none"
             >
                 {isPending ? (
                     <span className="flex items-center gap-2">
@@ -253,7 +253,7 @@ export const SmartPredictor: React.FC = () => {
     );
 
     const renderResults = () => (
-        <div className="bg-white/80 backdrop-blur-md rounded-[2rem] p-6 md:p-8 shadow-xl shadow-[#1e40af]/5 border border-white relative z-10 w-full text-left">
+        <div className="bg-white/80 backdrop-blur-md rounded-xl p-6 md:p-8 shadow-xl shadow-[#303552]/5 border border-white relative z-10 w-full text-left">
             {/* Header */}
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between mb-6 gap-4">
                 <div>
@@ -272,7 +272,7 @@ export const SmartPredictor: React.FC = () => {
             </div>
 
             {results.length === 0 ? (
-                <div className="text-center py-12 bg-gray-50/50 rounded-2xl border border-dashed border-gray-200">
+                <div className="text-center py-12 bg-gray-50/50 rounded-xl border border-dashed border-gray-200">
                     <div className="text-4xl mb-4">🔍</div>
                     <h4 className="text-lg font-bold text-gray-900 mb-2">No Matching Colleges Found</h4>
                     <p className="text-sm text-gray-500 max-w-sm mx-auto">Try adjusting your preferences (Branch, District) or changing your scores to see more options.</p>
@@ -282,14 +282,14 @@ export const SmartPredictor: React.FC = () => {
                     <table className="w-full text-sm border-collapse min-w-[700px]">
                         {/* Header */}
                         <thead>
-                            <tr className="bg-[#1e40af] text-white text-[11px] font-black uppercase tracking-wider">
-                                <th className="py-3.5 px-3 text-center border-r border-blue-700/40 w-10">Sr.</th>
-                                <th className="py-3.5 px-3 text-center border-r border-blue-700/40 whitespace-nowrap">Code</th>
-                                <th className="py-3.5 px-4 text-left border-r border-blue-700/40">Institute Name</th>
-                                <th className="py-3.5 px-3 text-center border-r border-blue-700/40 whitespace-nowrap">Branch</th>
-                                <th className="py-3.5 px-3 text-center border-r border-blue-700/40">District</th>
-                                <th className="py-3.5 px-3 text-center border-r border-blue-700/40">Exam</th>
-                                <th className="py-3.5 px-3 text-center border-r border-blue-700/40 whitespace-nowrap">Cutoff</th>
+                            <tr className="bg-[#303552] text-white text-[11px] font-black uppercase tracking-wider">
+                                <th className="py-3.5 px-3 text-center border-r border-slate-700/40 w-10">Sr.</th>
+                                <th className="py-3.5 px-3 text-center border-r border-slate-700/40 whitespace-nowrap">Code</th>
+                                <th className="py-3.5 px-4 text-left border-r border-slate-700/40">Institute Name</th>
+                                <th className="py-3.5 px-3 text-center border-r border-slate-700/40 whitespace-nowrap">Branch</th>
+                                <th className="py-3.5 px-3 text-center border-r border-slate-700/40">District</th>
+                                <th className="py-3.5 px-3 text-center border-r border-slate-700/40">Exam</th>
+                                <th className="py-3.5 px-3 text-center border-r border-slate-700/40 whitespace-nowrap">Cutoff</th>
                                 <th className="py-3.5 px-3 text-center whitespace-nowrap">Probability</th>
                             </tr>
                         </thead>
@@ -297,7 +297,7 @@ export const SmartPredictor: React.FC = () => {
                             {[...results].sort((a, b) => b.probability - a.probability).map((res, i) => (
                                 <tr
                                     key={i}
-                                    className={`border-b border-gray-100 hover:bg-blue-50/40 transition-colors ${i % 2 === 0 ? 'bg-white' : 'bg-gray-50/60'}`}
+                                    className={`border-b border-gray-100 hover:bg-slate-50/40 transition-colors ${i % 2 === 0 ? 'bg-white' : 'bg-gray-50/60'}`}
                                 >
                                     {/* Sr. No. */}
                                     <td className="py-3 px-3 text-center font-black text-gray-400 text-xs border-r border-gray-100">
@@ -326,7 +326,7 @@ export const SmartPredictor: React.FC = () => {
 
                                     {/* Exam Type */}
                                     <td className="py-3 px-3 text-center border-r border-gray-100">
-                                        <span className="inline-block px-2 py-0.5 bg-blue-50 text-blue-700 text-[9px] font-black uppercase tracking-widest rounded-full whitespace-nowrap">
+                                        <span className="inline-block px-2 py-0.5 bg-slate-50 text-slate-700 text-[9px] font-black uppercase tracking-widest rounded-full whitespace-nowrap">
                                             {res.examType}
                                         </span>
                                     </td>
@@ -362,7 +362,7 @@ export const SmartPredictor: React.FC = () => {
                 {/* Section Header */}
                 <div className="text-center mb-10">
                     <h2 className="text-4xl md:text-5xl font-black text-[#020617] tracking-tight mb-4 leading-tight">
-                        Predict Your Future <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#1e40af] to-purple-600">Instantly</span>
+                        Predict Your Future <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#303552] to-purple-600">Instantly</span>
                     </h2>
                     <p className="text-sm md:text-base text-gray-500 font-medium max-w-2xl mx-auto">
                         State-of-the-art college admission algorithm powered by 5-year cut-off trends, seating patterns, and AI analysis.
@@ -384,7 +384,7 @@ export const SmartPredictor: React.FC = () => {
                     </div>
 
                     {/* Video card */}
-                    <div className="bg-white rounded-2xl overflow-hidden shadow-xl shadow-blue-900/8 border border-gray-100">
+                    <div className="bg-white rounded-xl overflow-hidden shadow-xl shadow-slate-900/8 border border-gray-100">
                         {/* 16:9 iframe */}
                         <div className="relative w-full" style={{ paddingBottom: '42%' }}>
                             <iframe
@@ -409,9 +409,9 @@ export const SmartPredictor: React.FC = () => {
                                     <p className="text-[10px] text-gray-400 font-medium">Learn to get the most accurate predictions for your profile</p>
                                 </div>
                             </div>
-                            <div className="hidden sm:flex items-center gap-1.5 px-3 py-1 bg-blue-50 rounded-full">
-                                <svg className="w-3 h-3 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-                                <span className="text-[10px] font-bold text-blue-600 uppercase tracking-wide">Watch Before Predicting</span>
+                            <div className="hidden sm:flex items-center gap-1.5 px-3 py-1 bg-slate-50 rounded-full">
+                                <svg className="w-3 h-3 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                                <span className="text-[10px] font-bold text-slate-600 uppercase tracking-wide">Watch Before Predicting</span>
                             </div>
                         </div>
                     </div>
@@ -420,9 +420,9 @@ export const SmartPredictor: React.FC = () => {
                 {/* ── Predictor Form ── */}
                 <div className="w-full max-w-4xl relative">
                     {/* Background glows */}
-                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-blue-50/50 rounded-full blur-[100px] -z-10 pointer-events-none"></div>
+                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-slate-50/50 rounded-full blur-[100px] -z-10 pointer-events-none"></div>
                     <div className="absolute -top-10 -right-10 w-64 h-64 bg-purple-100/40 rounded-full blur-3xl -z-10 pointer-events-none"></div>
-                    <div className="absolute -bottom-10 -left-10 w-64 h-64 bg-blue-100/40 rounded-full blur-3xl -z-10 pointer-events-none"></div>
+                    <div className="absolute -bottom-10 -left-10 w-64 h-64 bg-slate-100/40 rounded-full blur-3xl -z-10 pointer-events-none"></div>
 
                     {step === 'form' ? renderForm() : renderResults()}
                 </div>

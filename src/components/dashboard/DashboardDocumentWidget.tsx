@@ -34,12 +34,12 @@ const DashboardDocumentWidget: React.FC = () => {
     };
 
     return (
-        <div className="bg-white rounded-3xl shadow-sm border border-gray-100 p-6 font-sans">
+        <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-6 font-sans">
             <div className="flex justify-between items-center mb-6">
                 <h3 className="text-[10px] font-black text-gray-300 uppercase tracking-widest">
                     My Documents
                 </h3>
-                <span className="text-[10px] font-black text-[#1e40af] bg-blue-50 px-2 py-1 rounded-lg">
+                <span className="text-[10px] font-black text-[#303552] bg-slate-50 px-2 py-1 rounded-lg">
                     {progress}%
                 </span>
             </div>
@@ -47,7 +47,7 @@ const DashboardDocumentWidget: React.FC = () => {
             {/* Progress Bar */}
             <div className="h-2 w-full bg-gray-100 rounded-full overflow-hidden mb-6">
                 <div
-                    className="h-full bg-[#1e40af] rounded-full transition-all duration-500 ease-out"
+                    className="h-full bg-[#303552] rounded-full transition-all duration-500 ease-out"
                     style={{ width: `${progress}%` }}
                 ></div>
             </div>
@@ -63,8 +63,8 @@ const DashboardDocumentWidget: React.FC = () => {
                         <div className={`
                             w-5 h-5 rounded flex items-center justify-center border mr-3 transition-all flex-shrink-0
                             ${checkedItems[doc.id]
-                                ? 'bg-[#1e40af] border-[#1e40af] text-white'
-                                : 'bg-white border-gray-200 group-hover:border-blue-300'}
+                                ? 'bg-[#303552] border-[#303552] text-white'
+                                : 'bg-white border-gray-200 group-hover:border-slate-300'}
                         `}>
                             {checkedItems[doc.id] && (
                                 <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path></svg>
@@ -82,7 +82,7 @@ const DashboardDocumentWidget: React.FC = () => {
 
             {/* Footer Action */}
             <div className="mt-6 pt-4 border-t border-gray-50 text-center">
-                <button className="text-[9px] font-black text-[#1e40af] uppercase tracking-widest hover:text-blue-700 transition-colors">
+                <button className="text-[9px] font-black text-[#303552] uppercase tracking-widest hover:text-slate-700 transition-colors">
                     View Full Checklist →
                 </button>
             </div>

@@ -8,9 +8,9 @@ export const PremiereResources: React.FC = () => {
             <div className="max-w-7xl mx-auto px-6 sm:px-8">
                 {/* Section Header */}
                 <div className="text-center mb-10">
-                    <span className="text-blue-600 font-bold tracking-widest uppercase text-[10px] mb-2 block">Everything You Need</span>
+                    <span className="text-slate-600 font-bold tracking-widest uppercase text-[10px] mb-2 block">Everything You Need</span>
                     <h2 className="text-3xl font-black text-[#020617] tracking-tight mb-4">Powerful Resources</h2>
-                    <div className="w-12 h-1 bg-blue-600 rounded-full mx-auto"></div>
+                    <div className="w-12 h-1 bg-slate-600 rounded-full mx-auto"></div>
                 </div>
 
                 <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">

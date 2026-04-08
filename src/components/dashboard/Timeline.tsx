@@ -13,12 +13,12 @@ interface TimelineProps {
 
 const Timeline: React.FC<TimelineProps> = ({ steps }) => {
     return (
-        <div className="bg-white rounded-3xl shadow-sm border border-gray-100 p-5 md:p-8 relative overflow-hidden">
+        <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-5 md:p-8 relative overflow-hidden">
             <div className="flex justify-between items-center mb-6 md:mb-10">
                 <h3 className="text-[11px] font-black text-[#020617] uppercase tracking-widest">
                     Process Timeline
                 </h3>
-                <span className="text-[10px] font-bold text-[#1e40af] italic bg-blue-50 px-3 py-1 rounded-full">
+                <span className="text-[10px] font-bold text-[#303552] italic bg-slate-50 px-3 py-1 rounded-full">
                     Live Tracking
                 </span>
             </div>
@@ -34,8 +34,8 @@ const Timeline: React.FC<TimelineProps> = ({ steps }) => {
                             {/* Circle Indicator */}
                             <div className={`
                                 w-8 h-8 md:w-10 md:h-10 rounded-full flex items-center justify-center font-bold text-xs md:text-sm shadow-sm transition-all z-10 shrink-0
-                                ${step.status === 'completed' ? 'bg-[#1e40af] text-white ring-2 md:ring-4 ring-blue-50' : ''}
-                                ${step.status === 'current' ? 'bg-white border-2 border-[#1e40af] text-[#1e40af] ring-2 md:ring-4 ring-blue-50' : ''}
+                                ${step.status === 'completed' ? 'bg-[#303552] text-white ring-2 md:ring-4 ring-slate-50' : ''}
+                                ${step.status === 'current' ? 'bg-white border-2 border-[#303552] text-[#303552] ring-2 md:ring-4 ring-slate-50' : ''}
                                 ${step.status === 'upcoming' ? 'bg-white border-2 border-gray-100 text-gray-300' : ''}
                             `}>
                                 {step.status === 'completed' ? (

@@ -128,15 +128,15 @@ export const BroadcastsTab = () => {
                                 file:mr-4 file:py-2 file:px-4
                                 file:rounded-xl file:border-0
                                 file:text-xs file:font-semibold
-                                file:bg-blue-50 file:text-[#1e40af]
-                                hover:file:bg-blue-100
+                                file:bg-slate-50 file:text-[#303552]
+                                hover:file:bg-slate-100
                             "
                         />
                     </div>
 
                     <Button
                         disabled={isLoading || uploading}
-                        className="w-full bg-[#1e40af] hover:bg-[#1e3a8a] py-3 rounded-xl text-[10px] font-black shadow-lg shadow-blue-900/20 uppercase tracking-widest mt-1"
+                        className="w-full bg-[#303552] hover:bg-[#1e3a8a] py-3 rounded-xl text-[10px] font-black shadow-lg shadow-slate-900/20 uppercase tracking-widest mt-1"
                     >
                         {isLoading || uploading ? 'Posting...' : 'Post Notice'}
                     </Button>
@@ -151,13 +151,13 @@ export const BroadcastsTab = () => {
 
                 <div className="space-y-3 max-h-[600px] overflow-y-auto pr-2 custom-scrollbar">
                     {notices.map((notice) => (
-                        <div key={notice.id} className="bg-white rounded-2xl p-5 shadow-lg border border-gray-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:shadow-xl transition-shadow">
+                        <div key={notice.id} className="bg-white rounded-xl p-5 shadow-lg border border-gray-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:shadow-xl transition-shadow">
                             <div>
                                 <div className="flex items-center gap-2 mb-1">
                                     <h4 className="text-sm font-black text-[#020617]">{notice.title}</h4>
                                     <span className={`text-[8px] font-bold px-2 py-0.5 rounded ${notice.priority === 'Urgent' ? 'bg-red-50 text-red-600' :
                                         notice.priority === 'Important' ? 'bg-orange-50 text-orange-600' :
-                                            'bg-blue-50 text-blue-600'
+                                            'bg-slate-50 text-slate-600'
                                         } uppercase tracking-widest`}>
                                         {notice.priority}
                                     </span>

@@ -83,15 +83,15 @@ export default function LoginPage() {
   // ... (rest of UI is same, just rendering)
   return (
     <div className="min-h-screen bg-gray-50 flex flex-col items-center justify-center p-4 relative">
-      <Link href="/" className="absolute top-8 left-8 flex items-center text-gray-400 hover:text-[#1e40af] transition-colors text-[10px] font-black uppercase tracking-widest">
+      <Link href="/" className="absolute top-8 left-8 flex items-center text-gray-400 hover:text-[#303552] transition-colors text-[10px] font-black uppercase tracking-widest">
         <svg className="w-3 h-3 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
         Back to Home
       </Link>
 
       {/* Logo */}
       {/* Logo */}
-      <Link href="/" className="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-6 shadow-sm border border-blue-100 hover:bg-blue-100 transition-colors">
-        <span className="text-xl font-black text-[#1e40af]">D</span>
+      <Link href="/" className="w-12 h-12 bg-slate-50 rounded-xl flex items-center justify-center mb-6 shadow-sm border border-slate-100 hover:bg-slate-100 transition-colors">
+        <span className="text-xl font-black text-[#303552]">D</span>
       </Link>
 
       {/* Header */}
@@ -105,7 +105,7 @@ export default function LoginPage() {
       </div>
 
       {/* Login Card */}
-      <div className="bg-white w-full max-w-sm rounded-[2rem] shadow-xl shadow-blue-900/5 border border-gray-100 p-8">
+      <div className="bg-white w-full max-w-sm rounded-xl shadow-xl shadow-slate-900/5 border border-gray-100 p-8">
 
 
 
@@ -139,7 +139,7 @@ export default function LoginPage() {
               <label className="block text-[9px] font-black text-gray-400 uppercase tracking-widest">
                 Password
               </label>
-              <Link href="#" className="text-[9px] font-bold text-[#1e40af] hover:underline">
+              <Link href="#" className="text-[9px] font-bold text-[#303552] hover:underline">
                 FORGOT?
               </Link>
             </div>
@@ -159,7 +159,7 @@ export default function LoginPage() {
             <Button
               type="submit"
               disabled={isLoading}
-              className="w-full bg-[#1e40af] hover:bg-[#1e3a8a] py-3.5 rounded-xl text-xs font-black shadow-lg shadow-blue-900/20 uppercase tracking-widest"
+              className="w-full bg-[#303552] hover:bg-[#1e3a8a] py-3.5 rounded-xl text-xs font-black shadow-lg shadow-slate-900/20 uppercase tracking-widest"
             >
               {isLoading ? 'Signing In...' : 'Sign In'}
             </Button>
@@ -170,7 +170,7 @@ export default function LoginPage() {
         <div className="mt-8 text-center">
           <Subheading className="text-center">
             Don't have an account?{' '}
-            <Link href="/register" className="text-[#1e40af] hover:text-[#1e3a8a] ml-1 normal-case tracking-normal">
+            <Link href="/register" className="text-[#303552] hover:text-[#1e3a8a] ml-1 normal-case tracking-normal">
               Register Now
             </Link>
           </Subheading>

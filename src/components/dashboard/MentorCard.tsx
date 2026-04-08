@@ -12,7 +12,7 @@ interface MentorCardProps {
 
 const MentorCard: React.FC<MentorCardProps> = ({ name, role, contact }) => {
     return (
-        <div className="bg-white rounded-3xl shadow-sm border border-gray-100 p-4 text-center">
+        <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-4 text-center">
             <h3 className="text-[9px] font-black text-gray-300 uppercase tracking-widest mb-2">
                 Counseling Mentor
             </h3>
@@ -40,7 +40,7 @@ const MentorCard: React.FC<MentorCardProps> = ({ name, role, contact }) => {
 
                 <a
                     href={contact ? `tel:${contact}` : '#'}
-                    className={`w-full bg-white hover:bg-gray-50 text-gray-700 border border-gray-200 hover:border-blue-400 font-bold uppercase tracking-widest py-2 rounded-lg text-[9px] flex items-center justify-center transition-all ${!contact ? 'opacity-50 cursor-not-allowed' : ''}`}
+                    className={`w-full bg-white hover:bg-gray-50 text-gray-700 border border-gray-200 hover:border-slate-400 font-bold uppercase tracking-widest py-2 rounded-lg text-[9px] flex items-center justify-center transition-all ${!contact ? 'opacity-50 cursor-not-allowed' : ''}`}
                     onClick={(e) => !contact && e.preventDefault()}
                 >
                     <svg className="w-3 h-3 mr-1.5 text-gray-400" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" /></svg>

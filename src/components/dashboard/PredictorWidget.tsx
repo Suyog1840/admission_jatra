@@ -5,7 +5,7 @@ import { Button } from '../ui/Button';
 
 const PredictorWidget: React.FC = () => {
     return (
-        <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 animate-fade-in">
+        <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-6 animate-fade-in">
             <div className="flex flex-col md:flex-row justify-between items-center gap-4">
                 <div className="text-center md:text-left">
                     <h3 className="text-lg font-black text-[#020617] mb-1">Smart Predictor</h3>
@@ -22,7 +22,7 @@ const PredictorWidget: React.FC = () => {
                         <input
                             type="text"
                             defaultValue="99.2"
-                            className="w-full md:w-24 h-10 rounded-lg border-gray-200 text-center font-black text-lg text-[#020617] focus:ring-0 focus:border-blue-500"
+                            className="w-full md:w-24 h-10 rounded-lg border-gray-200 text-center font-black text-lg text-[#020617] focus:ring-0 focus:border-slate-500"
                         />
                     </div>
                     <Button variant="primary" size="sm" className="whitespace-nowrap">

@@ -63,7 +63,7 @@ export function Dropdown({
             <button
                 type="button"
                 onClick={() => setIsOpen(!isOpen)}
-                className="w-full bg-gray-50 border border-gray-100 rounded-xl px-4 py-3 text-left text-sm font-bold text-[#020617] hover:bg-white focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-20 transition-all flex items-center justify-between"
+                className="w-full bg-gray-50 border border-gray-100 rounded-xl px-4 py-3 text-left text-sm font-bold text-[#020617] hover:bg-white focus:bg-white focus:outline-none focus:ring-2 focus:ring-slate-500 focus:ring-opacity-20 transition-all flex items-center justify-between"
             >
                 <span className={selectedOption ? 'text-[#020617]' : 'text-gray-400'}>
                     {selectedOption ? selectedOption.label : placeholder}
@@ -87,7 +87,7 @@ export function Dropdown({
                                 type="button"
                                 onClick={() => handleSelect(option.value)}
                                 className={`w-full text-left px-4 py-2.5 text-sm font-bold transition-colors ${option.value === value
-                                    ? 'bg-blue-50 text-[#1e40af]'
+                                    ? 'bg-slate-50 text-[#303552]'
                                     : 'text-[#020617] hover:bg-gray-50'
                                     }`}
                             >

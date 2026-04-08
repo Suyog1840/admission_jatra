@@ -21,7 +21,7 @@ const Input = forwardRef<HTMLInputElement, InputProps>(
                     className={`
             w-full px-3 py-2 rounded-lg border bg-white
             text-[#020617] font-bold text-xs placeholder:font-medium placeholder:text-gray-400
-            focus:outline-none focus:ring-2 focus:ring-[#1e40af] focus:border-transparent
+            focus:outline-none focus:ring-2 focus:ring-[#303552] focus:border-transparent
             disabled:cursor-not-allowed disabled:opacity-50
             transition-all duration-200
             ${error ? 'border-red-500 focus:ring-red-500' : 'border-gray-100'}

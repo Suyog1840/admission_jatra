@@ -175,7 +175,7 @@ function EnrollmentFlow() {
                     contact: formData.contactNumber.replace(/\D/g, ''), // Remove non-digits for cleaner passing
                 },
                 theme: {
-                    color: "#1e40af",
+                    color: "#303552",
                 },
                 modal: {
                     ondismiss: function () {
@@ -280,7 +280,7 @@ function EnrollmentFlow() {
                         <div className={`
                             w-7 h-7 rounded-full flex items-center justify-center text-[10px] font-black border-2 transition-colors
                             ${step >= s.id
-                                ? 'bg-[#1e40af] border-[#1e40af] text-white'
+                                ? 'bg-[#303552] border-[#303552] text-white'
                                 : 'bg-white border-gray-200 text-gray-300'}
                         `}>
                             {step > s.id ? (
@@ -289,13 +289,13 @@ function EnrollmentFlow() {
                         </div>
                         <span className={`
                             absolute top-9 text-[9px] font-bold uppercase tracking-widest whitespace-nowrap
-                            ${step >= s.id ? 'text-[#1e40af]' : 'text-gray-300'}
+                            ${step >= s.id ? 'text-[#303552]' : 'text-gray-300'}
                         `}>
                             {s.label}
                         </span>
                     </div>
                     {idx < arr.length - 1 && (
-                        <div className={`w-12 sm:w-24 h-0.5 mx-2 rounded transition-colors duration-300 ${step > s.id ? 'bg-[#1e40af]' : 'bg-gray-200'}`}></div>
+                        <div className={`w-12 sm:w-24 h-0.5 mx-2 rounded transition-colors duration-300 ${step > s.id ? 'bg-[#303552]' : 'bg-gray-200'}`}></div>
                     )}
                 </div>
             ))}
@@ -306,7 +306,7 @@ function EnrollmentFlow() {
     if (success) {
         return (
             <div className="min-h-screen bg-gray-50 flex items-center justify-center p-4">
-                <div className="bg-white w-full max-w-lg rounded-2xl shadow-xl p-8 text-center space-y-6">
+                <div className="bg-white w-full max-w-lg rounded-xl shadow-xl p-8 text-center space-y-6">
                     <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto text-green-600 text-3xl">
                         ✓
                     </div>
@@ -334,16 +334,16 @@ function EnrollmentFlow() {
                 <div className="mb-2 text-left">
                     <button
                         onClick={() => router.push('/pricing')}
-                        className="inline-flex items-center text-[10px] font-bold text-gray-400 hover:text-blue-600 transition-colors uppercase tracking-widest"
+                        className="inline-flex items-center text-[10px] font-bold text-gray-400 hover:text-slate-600 transition-colors uppercase tracking-widest"
                     >
                         <svg className="w-3 h-3 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 19l-7-7 7-7"></path></svg>
                         Change Plan
                     </button>
                 </div>
 
-                <div className="bg-white rounded-2xl shadow-xl overflow-hidden animate-fade-in relative">
+                <div className="bg-white rounded-xl shadow-xl overflow-hidden animate-fade-in relative">
                     <div className="pt-4 px-6 text-center border-b border-gray-50 pb-2">
-                        <div className="inline-block px-2.5 py-0.5 bg-blue-50 text-[#1e40af] rounded-full text-[8px] font-black uppercase tracking-widest mb-1">
+                        <div className="inline-block px-2.5 py-0.5 bg-slate-50 text-[#303552] rounded-full text-[8px] font-black uppercase tracking-widest mb-1">
                             Selected Plan: {getPlanName()}
                         </div>
                         <h1 className="text-lg font-black text-[#020617] mb-0 leading-tight">
@@ -504,8 +504,8 @@ function EnrollmentFlow() {
         return (
             <div className="max-w-md mx-auto">
                 <StepIndicator />
-                <div className="bg-white rounded-3xl shadow-xl overflow-hidden animate-fade-in relative">
-                    <div className="bg-[#1e40af] p-4 text-white text-center rounded-b-2xl relative z-10">
+                <div className="bg-white rounded-xl shadow-xl overflow-hidden animate-fade-in relative">
+                    <div className="bg-[#303552] p-4 text-white text-center rounded-b-2xl relative z-10">
                         <div className="flex justify-between items-center mb-3">
                             <span className="text-[9px] font-black uppercase tracking-widest opacity-80">Payment Gateway</span>
                             <div className="w-6 h-6 rounded bg-white/10 flex items-center justify-center font-bold text-[10px]">D</div>
@@ -545,7 +545,7 @@ function EnrollmentFlow() {
         return (
             <div className="max-w-md mx-auto">
                 <StepIndicator />
-                <div className="max-w-md mx-auto bg-white rounded-2xl shadow-xl overflow-hidden animate-fade-in py-6 px-6 text-center">
+                <div className="max-w-md mx-auto bg-white rounded-xl shadow-xl overflow-hidden animate-fade-in py-6 px-6 text-center">
                     <div className="w-10 h-10 bg-green-50 rounded-full flex items-center justify-center mx-auto mb-3">
                         <svg className="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M5 13l4 4L19 7"></path>

@@ -170,12 +170,12 @@ export const MentorsTab = () => {
                                 <span className="bg-gray-100 text-gray-600 px-1.5 py-0.5 rounded text-[9px] font-bold tracking-wider">{student.appId}</span>
                             </td>
                             <td className="py-2.5">
-                                <div className="text-[10px] font-medium text-[#1e40af]">{student.mentor || 'Unassigned'}</div>
+                                <div className="text-[10px] font-medium text-[#303552]">{student.mentor || 'Unassigned'}</div>
                             </td>
                             <td className="py-2.5 pr-2 text-right">
                                 <div className="flex justify-end items-center gap-2">
                                     <select
-                                        className="bg-gray-50 border border-gray-200 text-gray-600 text-[9px] rounded px-1 py-1 w-32 focus:outline-none focus:border-blue-500"
+                                        className="bg-gray-50 border border-gray-200 text-gray-600 text-[9px] rounded px-1 py-1 w-32 focus:outline-none focus:border-slate-500"
                                         onChange={(e) => handleAssign(student.id, e.target.value)}
                                         value={student.mentorId || ""}
                                         disabled={assigningId === student.id}
@@ -185,7 +185,7 @@ export const MentorsTab = () => {
                                             <option key={m.id} value={m.id}>{m.name}</option>
                                         ))}
                                     </select>
-                                    {assigningId === student.id && <span className="text-[8px] text-blue-500">...</span>}
+                                    {assigningId === student.id && <span className="text-[8px] text-slate-500">...</span>}
                                 </div>
                             </td>
                         </tr>
@@ -204,13 +204,13 @@ export const MentorsTab = () => {
                     <div className="flex gap-4 mt-2">
                         <button
                             onClick={() => setActiveView('list')}
-                            className={`text-[9px] font-black uppercase tracking-widest transition-colors ${activeView === 'list' ? 'text-[#1e40af] underline' : 'text-gray-400 hover:text-gray-600'}`}
+                            className={`text-[9px] font-black uppercase tracking-widest transition-colors ${activeView === 'list' ? 'text-[#303552] underline' : 'text-gray-400 hover:text-gray-600'}`}
                         >
                             Mentor List
                         </button>
                         <button
                             onClick={() => setActiveView('assignments')}
-                            className={`text-[9px] font-black uppercase tracking-widest transition-colors ${activeView === 'assignments' ? 'text-[#1e40af] underline' : 'text-gray-400 hover:text-gray-600'}`}
+                            className={`text-[9px] font-black uppercase tracking-widest transition-colors ${activeView === 'assignments' ? 'text-[#303552] underline' : 'text-gray-400 hover:text-gray-600'}`}
                         >
                             Student Assignments
                         </button>
@@ -273,7 +273,7 @@ export const MentorsTab = () => {
             {/* Create Modal */}
             {iscreateModalOpen && (
                 <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm">
-                    <div className="bg-white rounded-2xl shadow-2xl w-full max-w-md p-6">
+                    <div className="bg-white rounded-xl shadow-2xl w-full max-w-md p-6">
                         <Heading as="h3" className="mb-4">Add New Mentor</Heading>
                         {error && <div className="mb-4 p-2 bg-red-50 text-red-600 text-xs rounded">{error}</div>}
                         <form onSubmit={handleCreate} className="space-y-4">
@@ -282,7 +282,7 @@ export const MentorsTab = () => {
                                 <input
                                     required
                                     type="text"
-                                    className="w-full p-2 text-sm border border-gray-200 rounded-lg focus:outline-none focus:border-blue-500"
+                                    className="w-full p-2 text-sm border border-gray-200 rounded-lg focus:outline-none focus:border-slate-500"
                                     value={formData.name}
                                     onChange={e => setFormData({ ...formData, name: e.target.value })}
                                 />
@@ -292,7 +292,7 @@ export const MentorsTab = () => {
                                 <input
                                     required
                                     type="text"
-                                    className="w-full p-2 text-sm border border-gray-200 rounded-lg focus:outline-none focus:border-blue-500"
+                                    className="w-full p-2 text-sm border border-gray-200 rounded-lg focus:outline-none focus:border-slate-500"
                                     value={formData.contact}
                                     onChange={e => setFormData({ ...formData, contact: e.target.value })}
                                 />
@@ -302,7 +302,7 @@ export const MentorsTab = () => {
                                 <input
                                     required
                                     type="email"
-                                    className="w-full p-2 text-sm border border-gray-200 rounded-lg focus:outline-none focus:border-blue-500"
+                                    className="w-full p-2 text-sm border border-gray-200 rounded-lg focus:outline-none focus:border-slate-500"
                                     value={formData.email}
                                     onChange={e => setFormData({ ...formData, email: e.target.value })}
                                 />
@@ -312,7 +312,7 @@ export const MentorsTab = () => {
                                 <input
                                     required
                                     type="password"
-                                    className="w-full p-2 text-sm border border-gray-200 rounded-lg focus:outline-none focus:border-blue-500"
+                                    className="w-full p-2 text-sm border border-gray-200 rounded-lg focus:outline-none focus:border-slate-500"
                                     value={formData.password}
                                     onChange={e => setFormData({ ...formData, password: e.target.value })}
                                 />

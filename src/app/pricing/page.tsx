@@ -24,7 +24,7 @@ export default function PricingPage() {
             <Navbar user={null} onLogout={() => { }} />
 
             <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-4">
-                <Link href="/" className="inline-flex items-center text-[10px] font-bold text-gray-400 hover:text-blue-600 transition-colors uppercase tracking-widest">
+                <Link href="/" className="inline-flex items-center text-[10px] font-bold text-gray-400 hover:text-slate-600 transition-colors uppercase tracking-widest">
                     <svg className="w-3 h-3 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 19l-7-7 7-7"></path></svg>
                     Back to Home
                 </Link>
@@ -41,14 +41,14 @@ export default function PricingPage() {
                         Invest in your future with Maharashtra’s most trusted counseling team.
                         Every plan is designed to maximize your admission chances.
                     </p>
-                    <div className="w-8 h-1 bg-[#1e40af] rounded-full mx-auto mt-3"></div>
+                    <div className="w-8 h-1 bg-[#303552] rounded-full mx-auto mt-3"></div>
                 </div>
 
                 {/* Pricing Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 items-start">
 
                     {/* Basic Plan */}
-                    <div className="bg-white rounded-2xl border border-gray-100 p-5 shadow-lg relative group h-full flex flex-col">
+                    <div className="bg-white rounded-xl border border-gray-100 p-5 shadow-lg relative group h-full flex flex-col">
                         <div className="mb-3">
                             <h3 className="text-base font-black text-[#020617] mb-1">Basic</h3>
                             <p className="text-[9px] font-bold text-gray-400 uppercase tracking-widest">For Self-Driven Aspirants</p>
@@ -70,8 +70,8 @@ export default function PricingPage() {
                     </div>
 
                     {/* Expert Plan (Recommended) */}
-                    <div className="bg-white rounded-2xl border-2 border-[#1e40af] p-5 shadow-2xl shadow-blue-900/10 relative transform md:-translate-y-2 z-10 h-full flex flex-col">
-                        <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-[#1e40af] text-white px-3 py-1 rounded-full text-[9px] font-black uppercase tracking-widest shadow-lg whitespace-nowrap">
+                    <div className="bg-white rounded-xl border-2 border-[#303552] p-5 shadow-sm border border-slate-200 relative transform md:-translate-y-2 z-10 h-full flex flex-col">
+                        <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-[#303552] text-white px-3 py-1 rounded-full text-[9px] font-black uppercase tracking-widest shadow-lg whitespace-nowrap">
                             Most Recommended
                         </div>
                         <div className="mb-3 pt-1">
@@ -90,13 +90,13 @@ export default function PricingPage() {
                             <div className="flex items-center text-[10px] md:text-[11px] font-bold text-[#020617]"><CheckIcon /> Option Form Filling by experts</div>
                             <div className="flex items-center text-[10px] md:text-[11px] font-bold text-[#020617]"><CheckIcon /> Unlimited Queries</div>
                         </div>
-                        <Link href="/enrollment?plan=expert&price=4999" className="block text-center w-full py-2.5 rounded-lg bg-[#1e40af] text-white text-[10px] md:text-xs font-black uppercase tracking-wider hover:bg-[#1e3a8a] shadow-lg shadow-blue-900/20 transition-all transform hover:-translate-y-1">
+                        <Link href="/enrollment?plan=expert&price=4999" className="block text-center w-full py-2.5 rounded-lg bg-[#303552] text-white text-[10px] md:text-xs font-black uppercase tracking-wider hover:bg-[#1e3a8a] shadow-lg shadow-slate-900/20 transition-all transform hover:-translate-y-1">
                             Get Premium Guidance
                         </Link>
                     </div>
 
                     {/* VIP Plan */}
-                    <div className="bg-white rounded-2xl border border-gray-100 p-5 shadow-lg relative group h-full flex flex-col">
+                    <div className="bg-white rounded-xl border border-gray-100 p-5 shadow-lg relative group h-full flex flex-col">
                         <div className="mb-3">
                             <h3 className="text-base font-black text-[#020617] mb-1">Premium</h3>
                             <p className="text-[9px] font-bold text-gray-400 uppercase tracking-widest">Total Peace of Mind</p>

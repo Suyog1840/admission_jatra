@@ -21,7 +21,7 @@ export default function Icon() {
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    color: '#1e40af', // Brand Blue
+                    color: '#303552', // Brand Blue
                     fontWeight: 900,
                     fontFamily: 'sans-serif',
                 }}

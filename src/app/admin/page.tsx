@@ -35,7 +35,7 @@ export default function AdminPage() {
                     {/* Admin Profile & Actions */}
                     <div className="flex items-center justify-between mb-2">
                         <div className="flex items-center gap-4">
-                            <div className="w-12 h-12 bg-[#020617] rounded-2xl flex items-center justify-center text-white font-black text-lg shadow-lg shadow-gray-200">
+                            <div className="w-12 h-12 bg-[#020617] rounded-xl flex items-center justify-center text-white font-black text-lg shadow-lg shadow-gray-200">
                                 A
                             </div>
                             <div>
@@ -45,7 +45,7 @@ export default function AdminPage() {
                         </div>
                         <Button
                             onClick={handleSync}
-                            className="bg-[#1e40af] hover:bg-[#1e3a8a] text-white text-[10px] font-black uppercase tracking-widest px-6 py-2.5 rounded-xl shadow-lg shadow-blue-900/20 active:scale-95 transition-all"
+                            className="bg-[#303552] hover:bg-[#1e3a8a] text-white text-[10px] font-black uppercase tracking-widest px-6 py-2.5 rounded-xl shadow-lg shadow-slate-900/20 active:scale-95 transition-all"
                         >
                             Global Sync
                         </Button>
@@ -57,7 +57,7 @@ export default function AdminPage() {
                         <button
                             onClick={() => setActiveTab('broadcasts')}
                             className={`pb-4 text-[10px] font-black uppercase tracking-widest transition-all whitespace-nowrap ${activeTab === 'broadcasts'
-                                ? 'text-[#1e40af] border-b-2 border-[#1e40af]'
+                                ? 'text-[#303552] border-b-2 border-[#303552]'
                                 : 'text-gray-300 hover:text-gray-500'
                                 }`}
                         >
@@ -66,7 +66,7 @@ export default function AdminPage() {
                         <button
                             onClick={() => setActiveTab('enrollments')}
                             className={`pb-4 text-[10px] font-black uppercase tracking-widest transition-all whitespace-nowrap ${activeTab === 'enrollments'
-                                ? 'text-[#1e40af] border-b-2 border-[#1e40af]'
+                                ? 'text-[#303552] border-b-2 border-[#303552]'
                                 : 'text-gray-300 hover:text-gray-500'
                                 }`}
                         >
@@ -75,7 +75,7 @@ export default function AdminPage() {
                         <button
                             onClick={() => setActiveTab('mentors')}
                             className={`pb-4 text-[10px] font-black uppercase tracking-widest transition-all whitespace-nowrap ${activeTab === 'mentors'
-                                ? 'text-[#1e40af] border-b-2 border-[#1e40af]'
+                                ? 'text-[#303552] border-b-2 border-[#303552]'
                                 : 'text-gray-300 hover:text-gray-500'
                                 }`}
                         >
@@ -84,7 +84,7 @@ export default function AdminPage() {
                         <button
                             onClick={() => setActiveTab('docs')}
                             className={`pb-4 text-[10px] font-black uppercase tracking-widest transition-all whitespace-nowrap ${activeTab === 'docs'
-                                ? 'text-[#1e40af] border-b-2 border-[#1e40af]'
+                                ? 'text-[#303552] border-b-2 border-[#303552]'
                                 : 'text-gray-300 hover:text-gray-500'
                                 }`}
                         >
@@ -93,7 +93,7 @@ export default function AdminPage() {
                         <button
                             onClick={() => setActiveTab('timeline')}
                             className={`pb-4 text-[10px] font-black uppercase tracking-widest transition-all whitespace-nowrap ${activeTab === 'timeline'
-                                ? 'text-[#1e40af] border-b-2 border-[#1e40af]'
+                                ? 'text-[#303552] border-b-2 border-[#303552]'
                                 : 'text-gray-300 hover:text-gray-500'
                                 }`}
                         >

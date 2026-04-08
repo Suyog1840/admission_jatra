@@ -153,7 +153,7 @@ export default function MentorPage() {
                     <Button
                         onClick={init}
                         disabled={isLoading}
-                        className="bg-[#1e40af] hover:bg-[#1e3a8a] text-white text-[10px] font-black uppercase tracking-widest px-6 py-2.5 rounded-xl shadow-lg shadow-blue-900/20 active:scale-95 transition-all"
+                        className="bg-[#303552] hover:bg-[#1e3a8a] text-white text-[10px] font-black uppercase tracking-widest px-6 py-2.5 rounded-xl shadow-lg shadow-slate-900/20 active:scale-95 transition-all"
                     >
                         {isLoading ? 'Syncing...' : 'Global Sync'}
                     </Button>
@@ -244,7 +244,7 @@ export default function MentorPage() {
                                                 <div className="text-[9px] text-gray-400">{student.domicileState || '-'}</div>
                                             </td>
                                             <td className="py-2.5">
-                                                <div className="font-black text-xs text-[#1e40af]">#{student.rank || 'N/A'}</div>
+                                                <div className="font-black text-xs text-[#303552]">#{student.rank || 'N/A'}</div>
                                                 <div className="text-[8px] uppercase tracking-wider text-gray-400">{student.examType || '-'}</div>
                                             </td>
                                             <td className="py-2.5">

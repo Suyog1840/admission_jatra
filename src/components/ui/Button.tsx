@@ -13,10 +13,10 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
         const baseStyles = 'inline-flex items-center justify-center font-black uppercase tracking-wider rounded-lg transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed';
 
         const variants = {
-            primary: 'bg-[#1e40af] text-white hover:bg-[#1e3a8a] shadow-lg shadow-blue-900/20 focus:ring-[#1e40af]',
-            secondary: 'bg-white text-[#1e40af] hover:bg-gray-50 border-2 border-[#1e40af] focus:ring-[#1e40af]',
+            primary: 'bg-[#303552] text-white hover:bg-[#1e3a8a] shadow-lg shadow-slate-900/20 focus:ring-[#303552]',
+            secondary: 'bg-white text-[#303552] hover:bg-gray-50 border-2 border-[#303552] focus:ring-[#303552]',
             outline: 'border border-gray-200 bg-white text-[#020617] hover:bg-gray-50 focus:ring-gray-200',
-            ghost: 'text-gray-500 hover:text-[#1e40af] hover:bg-blue-50 focus:ring-transparent shadow-none',
+            ghost: 'text-gray-500 hover:text-[#303552] hover:bg-slate-50 focus:ring-transparent shadow-none',
         };
 
         const sizes = {

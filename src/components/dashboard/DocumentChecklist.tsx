@@ -39,9 +39,9 @@ const DocumentChecklist: React.FC = () => {
     };
 
     return (
-        <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 md:p-8 max-w-3xl mx-auto">
+        <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-6 md:p-8 max-w-3xl mx-auto">
             <div className="text-center mb-8">
-                <div className="inline-block w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center text-2xl mb-4 shadow-sm">
+                <div className="inline-block w-14 h-14 bg-slate-50 rounded-xl flex items-center justify-center text-2xl mb-4 shadow-sm">
                     📁
                 </div>
                 <h1 className="text-xl md:text-2xl font-black text-[#020617] mb-2">Document Checker</h1>
@@ -51,14 +51,14 @@ const DocumentChecklist: React.FC = () => {
             </div>
 
             {/* Progress Section */}
-            <div className="mb-8 bg-gray-50 p-6 rounded-2xl border border-gray-100">
+            <div className="mb-8 bg-gray-50 p-6 rounded-xl border border-gray-100">
                 <div className="flex justify-between items-end mb-3">
                     <span className="text-[10px] font-black text-gray-400 uppercase tracking-widest">Completion Status</span>
-                    <span className="text-2xl font-black text-[#1e40af]">{progress}%</span>
+                    <span className="text-2xl font-black text-[#303552]">{progress}%</span>
                 </div>
                 <div className="h-3 w-full bg-white rounded-full overflow-hidden border border-gray-200">
                     <div
-                        className="h-full bg-[#1e40af] rounded-full transition-all duration-500 ease-out"
+                        className="h-full bg-[#303552] rounded-full transition-all duration-500 ease-out"
                         style={{ width: `${progress}%` }}
                     ></div>
                 </div>
@@ -73,15 +73,15 @@ const DocumentChecklist: React.FC = () => {
                         className={`
                             flex items-center p-4 rounded-xl border cursor-pointer transition-all duration-200 group
                             ${checkedItems[doc.id]
-                                ? 'bg-blue-50 border-blue-200 shadow-sm'
-                                : 'bg-white border-gray-100 hover:border-blue-300 hover:shadow-sm'}
+                                ? 'bg-slate-50 border-slate-200 shadow-sm'
+                                : 'bg-white border-gray-100 hover:border-slate-300 hover:shadow-sm'}
                         `}
                     >
                         <div className={`
                             w-6 h-6 rounded flex items-center justify-center border-2 mr-4 transition-colors
                             ${checkedItems[doc.id]
-                                ? 'bg-[#1e40af] border-[#1e40af] text-white'
-                                : 'bg-white border-gray-200 group-hover:border-blue-300'}
+                                ? 'bg-[#303552] border-[#303552] text-white'
+                                : 'bg-white border-gray-200 group-hover:border-slate-300'}
                         `}>
                             {checkedItems[doc.id] && (
                                 <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path></svg>
@@ -91,7 +91,7 @@ const DocumentChecklist: React.FC = () => {
                         <div className="flex-grow">
                             <p className={`
                                 text-sm font-bold transition-colors
-                                ${checkedItems[doc.id] ? 'text-[#1e40af]' : 'text-gray-700'}
+                                ${checkedItems[doc.id] ? 'text-[#303552]' : 'text-gray-700'}
                             `}>
                                 {doc.label}
                             </p>
@@ -101,7 +101,7 @@ const DocumentChecklist: React.FC = () => {
                         </div>
 
                         {checkedItems[doc.id] && (
-                            <span className="text-[9px] font-black text-[#1e40af] uppercase tracking-widest">
+                            <span className="text-[9px] font-black text-[#303552] uppercase tracking-widest">
                                 COMPLETED
                             </span>
                         )}
