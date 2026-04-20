@@ -59,7 +59,7 @@ export function CollegeTable({ colleges, currentPage, totalPages }: Props) {
                 <div className="flex gap-2">
                     {currentPage > 1 && (
                         <Link
-                            href={`/student/colleges?page=${currentPage - 1}`}
+                            href={`/colleges?page=${currentPage - 1}`}
                             className="bg-white border border-gray-200 hover:bg-gray-50 text-gray-600 px-4 py-2 rounded-lg text-xs font-bold transition-all shadow-sm"
                         >
                             Previous
@@ -67,7 +67,7 @@ export function CollegeTable({ colleges, currentPage, totalPages }: Props) {
                     )}
                     {currentPage < totalPages && (
                         <Link
-                            href={`/student/colleges?page=${currentPage + 1}`}
+                            href={`/colleges?page=${currentPage + 1}`}
                             className="bg-[#020617] text-white hover:bg-[#1e293b] px-4 py-2 rounded-lg text-xs font-bold transition-all shadow-lg shadow-gray-900/10"
                         >
                             Next

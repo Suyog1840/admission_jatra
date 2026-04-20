@@ -22,9 +22,9 @@ export default function Footer() {
                         <h4 className="font-bold text-white mb-6 text-sm">Quick Links</h4>
                         <ul className="space-y-3">
                             <li><a href="/#counsellors" className="text-slate-400 hover:text-[#ea580c] text-xs font-medium transition-colors">Our Counsellors</a></li>
-                            <li><Link href="/student/predictor" className="text-slate-400 hover:text-[#ea580c] text-xs font-medium transition-colors">College Predictor</Link></li>
-                            <li><Link href="/student/fees" className="text-slate-400 hover:text-[#ea580c] text-xs font-medium transition-colors">Fee Structures</Link></li>
-                            <li><Link href="/student/documents" className="text-slate-400 hover:text-[#ea580c] text-xs font-medium transition-colors">Document Lists</Link></li>
+                            <li><Link href="/predictor" className="text-slate-400 hover:text-[#ea580c] text-xs font-medium transition-colors">College Predictor</Link></li>
+                            <li><Link href="/fees" className="text-slate-400 hover:text-[#ea580c] text-xs font-medium transition-colors">Fee Structures</Link></li>
+                            <li><Link href="/documents" className="text-slate-400 hover:text-[#ea580c] text-xs font-medium transition-colors">Document Lists</Link></li>
                         </ul>
                     </div>
 

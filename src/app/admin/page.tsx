@@ -5,15 +5,11 @@ import Navbar from '../../components/layout/Navbar';
 import { Button } from '../../components/ui/Button';
 import { Heading } from '../../components/ui/Heading';
 import { Subheading } from '../../components/ui/Subheading';
-
-import { TimelineEditor } from '../../components/admin/TimelineEditor';
-import { BroadcastsTab } from '../../components/admin/BroadcastsTab';
-import { EnrollmentsTab } from '../../components/admin/EnrollmentsTab';
-import { MentorsTab } from '../../components/admin/MentorsTab';
-import { DocVaultTab } from '../../components/admin/DocVaultTab';
+import { CounsellorsTab } from '../../components/admin/CounsellorsTab';
 
 export default function AdminPage() {
-    const [activeTab, setActiveTab] = useState<'broadcasts' | 'enrollments' | 'docs' | 'timeline' | 'mentors'>('timeline');
+    // Only one tab now, but keeping structure if future CRM tabs are added
+    const [activeTab, setActiveTab] = useState<'counsellors'>('counsellors');
     const [refreshKey, setRefreshKey] = useState(0);
 
     const handleSync = () => {
@@ -40,7 +36,7 @@ export default function AdminPage() {
                             </div>
                             <div>
                                 <Heading as="h1" className="text-lg leading-tight">System Admin</Heading>
-                                <Subheading>Control Terminal</Subheading>
+                                <Subheading>Global Control Terminal</Subheading>
                             </div>
                         </div>
                         <Button
@@ -51,65 +47,25 @@ export default function AdminPage() {
                         </Button>
                     </div>
 
-
-                    {/* Tags Navigation */}
+                    {/* Tags Navigation (Simplified) */}
                     <div className="flex items-center gap-8 mt-6 overflow-x-auto no-scrollbar">
                         <button
-                            onClick={() => setActiveTab('broadcasts')}
-                            className={`pb-4 text-[10px] font-black uppercase tracking-widest transition-all whitespace-nowrap ${activeTab === 'broadcasts'
+                            onClick={() => setActiveTab('counsellors')}
+                            className={`pb-4 text-[10px] font-black uppercase tracking-widest transition-all whitespace-nowrap ${activeTab === 'counsellors'
                                 ? 'text-[#303552] border-b-2 border-[#303552]'
                                 : 'text-gray-300 hover:text-gray-500'
                                 }`}
                         >
-                            Broadcasts
+                            Counsellors CRM
                         </button>
-                        <button
-                            onClick={() => setActiveTab('enrollments')}
-                            className={`pb-4 text-[10px] font-black uppercase tracking-widest transition-all whitespace-nowrap ${activeTab === 'enrollments'
-                                ? 'text-[#303552] border-b-2 border-[#303552]'
-                                : 'text-gray-300 hover:text-gray-500'
-                                }`}
-                        >
-                            Enrollments
-                        </button>
-                        <button
-                            onClick={() => setActiveTab('mentors')}
-                            className={`pb-4 text-[10px] font-black uppercase tracking-widest transition-all whitespace-nowrap ${activeTab === 'mentors'
-                                ? 'text-[#303552] border-b-2 border-[#303552]'
-                                : 'text-gray-300 hover:text-gray-500'
-                                }`}
-                        >
-                            Mentors
-                        </button>
-                        <button
-                            onClick={() => setActiveTab('docs')}
-                            className={`pb-4 text-[10px] font-black uppercase tracking-widest transition-all whitespace-nowrap ${activeTab === 'docs'
-                                ? 'text-[#303552] border-b-2 border-[#303552]'
-                                : 'text-gray-300 hover:text-gray-500'
-                                }`}
-                        >
-                            Document Vault
-                        </button>
-                        <button
-                            onClick={() => setActiveTab('timeline')}
-                            className={`pb-4 text-[10px] font-black uppercase tracking-widest transition-all whitespace-nowrap ${activeTab === 'timeline'
-                                ? 'text-[#303552] border-b-2 border-[#303552]'
-                                : 'text-gray-300 hover:text-gray-500'
-                                }`}
-                        >
-                            Timeline Editor
-                        </button>
+                        {/* More CRM modules can be added here in the future effortlessly */}
                     </div>
                 </div>
             </div>
 
             {/* Main Content Area */}
             <main className="max-w-7xl mx-auto px-6 py-8">
-                {activeTab === 'broadcasts' && <BroadcastsTab key={refreshKey} />}
-                {activeTab === 'enrollments' && <EnrollmentsTab key={refreshKey} />}
-                {activeTab === 'mentors' && <MentorsTab key={refreshKey} />}
-                {activeTab === 'docs' && <DocVaultTab key={refreshKey} />}
-                {activeTab === 'timeline' && <TimelineEditor key={refreshKey} />}
+                {activeTab === 'counsellors' && <CounsellorsTab key={refreshKey} />}
             </main>
         </div>
     );

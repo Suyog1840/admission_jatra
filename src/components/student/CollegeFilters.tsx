@@ -60,7 +60,7 @@ export function CollegeFilters() {
         // Reset page on filter change
         params.delete('page');
 
-        router.push(`/student/colleges?${params.toString()}`);
+        router.push(`/colleges?${params.toString()}`);
     };
 
     // Handlers
@@ -84,7 +84,7 @@ export function CollegeFilters() {
         setDistrict('All');
         setUniversity('All');
         setStatus('All');
-        router.push('/student/colleges');
+        router.push('/colleges');
     };
 
     // Render Helpers

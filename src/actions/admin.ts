@@ -65,6 +65,6 @@ export async function updateCollegeFeesUrl(collegeCode: string, pdfUrl: string) 
         return { success: false, error: error.message };
     }
 
-    revalidatePath('/student/fees');
+    revalidatePath('/fees');
     return { success: true };
 }

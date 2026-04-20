@@ -15,7 +15,7 @@ export const PremiereResources: React.FC = () => {
 
                 <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">
                     <div className="col-span-1">
-                        <Link href="/student/colleges" className="block h-full">
+                        <Link href="/colleges" className="block h-full">
                             <ServiceCard
                                 title="College Lists"
                                 description="Access government & private college lists."
@@ -24,7 +24,7 @@ export const PremiereResources: React.FC = () => {
                         </Link>
                     </div>
                     <div className="col-span-1">
-                        <Link href="/student/fees" className="block h-full">
+                        <Link href="/fees" className="block h-full">
                             <ServiceCard
                                 title="Fees Structure"
                                 description="Detailed tuition & fees breakdown."
@@ -33,7 +33,7 @@ export const PremiereResources: React.FC = () => {
                         </Link>
                     </div>
                     <div className="col-span-2 md:col-span-1">
-                        <Link href="/student/documents" className="block h-full">
+                        <Link href="/documents" className="block h-full">
                             <ServiceCard
                                 title="Documents"
                                 description="Lists tailored to your category."

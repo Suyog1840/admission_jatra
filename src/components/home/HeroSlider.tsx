@@ -43,7 +43,7 @@ export default function HeroSlider() {
             ),
             subtext: "We analyze branch-wise, category-wise & round-wise cutoffs to generate the best option form sequence.",
             cta: "Predict College",
-            ctaLink: "/student/predictor",
+            ctaLink: "/predictor",
             visual: "dashboard",
             badges: []
         },

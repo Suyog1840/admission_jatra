@@ -8,8 +8,8 @@ import Image from 'next/image';
 import admissionJatraLogo from '@/assets/admssion_jatra.jpeg';
 
 interface NavbarProps {
-    user: User | null;
-    onLogout: () => void;
+    user?: User | null;
+    onLogout?: () => void;
 }
 
 const Navbar: React.FC<NavbarProps> = ({ user: initialUser, onLogout }) => {
@@ -51,11 +51,11 @@ const Navbar: React.FC<NavbarProps> = ({ user: initialUser, onLogout }) => {
 
                     {/* Desktop Menu */}
                     <div className="hidden md:flex items-center gap-5 lg:gap-7">
-                        <a href="/#counsellors" className="text-gray-500 hover:text-[#ea580c] transition-colors text-[10px] font-black uppercase tracking-widest">Counsellors</a>
-                        <Link href="/student/predictor" className="text-gray-500 hover:text-[#303552] transition-colors text-[10px] font-black uppercase tracking-widest">Predictor</Link>
-                        <Link href="/student/colleges" className="text-gray-500 hover:text-[#303552] transition-colors text-[10px] font-black uppercase tracking-widest">Colleges</Link>
-                        <Link href="/student/fees" className="text-gray-500 hover:text-[#303552] transition-colors text-[10px] font-black uppercase tracking-widest">Fees</Link>
-                        <Link href="/student/documents" className="text-gray-500 hover:text-[#303552] transition-colors text-[10px] font-black uppercase tracking-widest">Docs</Link>
+                        <Link href="/counsellors" className="text-gray-500 hover:text-[#ea580c] transition-colors text-[10px] font-black uppercase tracking-widest">Counsellors</Link>
+                        <Link href="/predictor" className="text-gray-500 hover:text-[#303552] transition-colors text-[10px] font-black uppercase tracking-widest">Predictor</Link>
+                        <Link href="/colleges" className="text-gray-500 hover:text-[#303552] transition-colors text-[10px] font-black uppercase tracking-widest">Colleges</Link>
+                        <Link href="/fees" className="text-gray-500 hover:text-[#303552] transition-colors text-[10px] font-black uppercase tracking-widest">Fees</Link>
+                        <Link href="/documents" className="text-gray-500 hover:text-[#303552] transition-colors text-[10px] font-black uppercase tracking-widest">Docs</Link>
 
                         <div className="h-4 w-[1px] bg-gray-100 mx-1"></div>
 
@@ -80,6 +80,13 @@ const Navbar: React.FC<NavbarProps> = ({ user: initialUser, onLogout }) => {
                                 </div>
                             </a>
                         </div>
+                        
+                        <div className="h-4 w-[1px] bg-gray-100 mx-1"></div>
+
+                        {/* Admin Login */}
+                        <Link href="/login" className="bg-[#020617] hover:bg-[#ea580c] text-white text-[10px] font-black uppercase tracking-widest px-5 py-2.5 rounded-full transition-all shadow-lg shadow-slate-900/10">
+                            Admin Login
+                        </Link>
                     </div>
 
                     {/* Mobile Menu Actions */}
@@ -106,20 +113,24 @@ const Navbar: React.FC<NavbarProps> = ({ user: initialUser, onLogout }) => {
             {/* Mobile Dropdown */}
             {isMenuOpen && (
                 <div className="md:hidden border-t border-gray-100 bg-white absolute top-16 sm:top-20 left-0 right-0 shadow-lg py-4 px-6 flex flex-col gap-4 animate-fade-in z-40">
-                    <a href="/#counsellors" className="flex items-center gap-3 py-2 text-sm font-bold text-gray-600 hover:text-[#ea580c] transition-colors" onClick={() => setIsMenuOpen(false)}>
+                    <Link href="/counsellors" className="flex items-center gap-3 py-2 text-sm font-bold text-gray-600 hover:text-[#ea580c] transition-colors" onClick={() => setIsMenuOpen(false)}>
                         <span>👨‍💼</span> Counsellors
-                    </a>
-                    <Link href="/student/predictor" className="flex items-center gap-3 py-2 text-sm font-bold text-gray-600 hover:text-[#303552] transition-colors" onClick={() => setIsMenuOpen(false)}>
+                    </Link>
+                    <Link href="/predictor" className="flex items-center gap-3 py-2 text-sm font-bold text-gray-600 hover:text-[#303552] transition-colors" onClick={() => setIsMenuOpen(false)}>
                         <span>📊</span> Predictor
                     </Link>
-                    <Link href="/student/colleges" className="flex items-center gap-3 py-2 text-sm font-bold text-gray-600 hover:text-[#303552] transition-colors" onClick={() => setIsMenuOpen(false)}>
+                    <Link href="/colleges" className="flex items-center gap-3 py-2 text-sm font-bold text-gray-600 hover:text-[#303552] transition-colors" onClick={() => setIsMenuOpen(false)}>
                         <span>🏛️</span> Colleges
                     </Link>
-                    <Link href="/student/fees" className="flex items-center gap-3 py-2 text-sm font-bold text-gray-600 hover:text-[#303552] transition-colors" onClick={() => setIsMenuOpen(false)}>
+                    <Link href="/fees" className="flex items-center gap-3 py-2 text-sm font-bold text-gray-600 hover:text-[#303552] transition-colors" onClick={() => setIsMenuOpen(false)}>
                         <span>💰</span> Fees
                     </Link>
-                    <Link href="/student/documents" className="flex items-center gap-3 py-2 text-sm font-bold text-gray-600 hover:text-[#303552] transition-colors" onClick={() => setIsMenuOpen(false)}>
+                    <Link href="/documents" className="flex items-center gap-3 py-2 text-sm font-bold text-gray-600 hover:text-[#303552] transition-colors" onClick={() => setIsMenuOpen(false)}>
                         <span>📄</span> Documents
+                    </Link>
+                    <div className="h-[1px] bg-gray-100 my-2"></div>
+                    <Link href="/login" className="flex items-center justify-center gap-3 py-3 text-sm font-bold text-white bg-[#020617] rounded-xl hover:bg-[#ea580c] transition-colors" onClick={() => setIsMenuOpen(false)}>
+                        Admin Login
                     </Link>
                 </div>
             )}
